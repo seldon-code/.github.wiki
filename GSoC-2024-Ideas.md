@@ -1,6 +1,6 @@
 # Overview
 
-Understanding the dynamics of opinions within social networks is crucial across various fields, including sociology, political science, and more. We introduce **Seldon**, an open-source, high-performance computing-friendly C++ engine coupled with a Python plotting toolkit, aimed at merging insights from diverse domains such as computer science, machine learning, and the humanities. Our framework supports a wide range of empirical models for opinion dynamics, including but not limited to the De Groot model, the Voter model, and more contemporary activity-driven models. The study of phase transitions within these systems, drawing parallels to the classic Ising model, will also be explored.
+Understanding the dynamics of opinions within social networks is crucial across various fields, including sociology, political science, and more. We introduce **Seldon**, an open-source, high-performance computing-friendly C++ engine coupled with a Python plotting toolkit, aimed at merging insights from diverse domains such as computer science, machine learning, and the humanities. Our framework supports a wide range of empirical models for opinion dynamics, including but not limited to the De Groot model, and more contemporary activity-driven models. The study of phase transitions within these systems, drawing parallels to the classic Ising model, will also be explored.
 
 ## Python Bindings for Seldon
 
@@ -14,6 +14,8 @@ The first project revolves around creating Python bindings for the **Seldon** C+
 
 **Potential mentors:** Amrita Goswami, Rohit Goswami, Moritz Sallermann
 
+**Goals:** A full (shallow) set of bindings would be the basic deliverable. Followed by a `pip` installable package. There will likely be some scoping changes to the class structure as well, to prevent singletons.
+
 ## Hari-Plotter Enhancements and ASV Visuals
 
 The second project focuses on enhancing **Hari-Plotter**, our toolkit for dynamic simulation reruns and replotting. This involves developing functionalities for seamlessly running simulations, updating plots in real-time, and incorporating Animated Scientific Visualizations (ASV) to better represent the dynamics of opinions within social networks.
@@ -26,11 +28,15 @@ The second project focuses on enhancing **Hari-Plotter**, our toolkit for dynami
 
 **Potential mentors:** Rohit Goswami, Moritz Sallermann, Amrita Goswami
 
+**Goals:** The output here is a series of tutorials and tests for visualizing the dynamic networks, not only through the global evolution and from the agent-based perspective. A key deliverable here would also to ensure the networks can be visualized by NetworkX. We have a basic set of animations as well, but these should be improved and restructured.
+
 ## Reworking Robbie with JAX or PyTorch
 
 The third project aims at reworking the **Robbie** library, which is currently tailored for neural network experimentation. The project's goal is to reimplement Robbie using either JAX or PyTorch to enable faster and more efficient iterative implementations, particularly for applications in studying opinion dynamics through machine learning models.
 
 **Required knowledge:** Proficiency in Python with practical experience in JAX or PyTorch. A good understanding of neural networks, their architectures, and optimization techniques. Interest in the application of machine learning to social science or physics problems is a plus.
+
+**Goals** The final goal here is to enhance the current consensus techniques by using messaging passing and Graph Neural Networks. This project is a stepping stone to this end. The initial task is a fairly straightforward port to the automatically differentiable library. The rest of the project deals with implementing the GNNs along with basic Bayseian neural network principles. Additionally, this implementation is expected to use uncertainity quantification to provide more modeling inputs w.r.t changing precision (`single` / `double` / `bfloat`)
 
 **Project length:** 350 hours
 
