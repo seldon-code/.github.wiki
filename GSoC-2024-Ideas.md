@@ -36,13 +36,13 @@ The third project aims at reworking the **Robbie** library, which is currently t
 
 **Required knowledge:** Proficiency in Python with practical experience in JAX or PyTorch. A good understanding of neural networks, their architectures, and optimization techniques. Interest in the application of machine learning to social science or physics problems is a plus.
 
-**Goals** The final goal here is to enhance the current consensus techniques by using messaging passing and Graph Neural Networks. This project is a stepping stone to this end. The initial task is a fairly straightforward port to the automatically differentiable library. The rest of the project deals with implementing the GNNs along with basic Bayseian neural network principles. Additionally, this implementation is expected to use uncertainity quantification to provide more modeling inputs w.r.t changing precision (`single` / `double` / `bfloat`)
-
 **Project length:** 350 hours
 
 **Difficulty level:** Medium
 
 **Potential mentors:** Moritz Sallermann, Amrita Goswami, Rohit Goswami
+
+**Goals** The final goal here is to enhance the current consensus techniques by using messaging passing and Graph Neural Networks. This project is a stepping stone to this end. The initial task is a fairly straightforward port to the automatically differentiable library. The rest of the project deals with implementing the GNNs along with basic Bayseian neural network principles. Additionally, this implementation is expected to use uncertainity quantification to provide more modeling inputs w.r.t changing precision (`single` / `double` / `bfloat`). As a stretch goal, likelihood functions tailored to opinion dynamics runs will be developed using the AD libraries to demonstrate the faster turn-around made possible by not hand-rolling the NN.
 
 ## Your Idea
 
