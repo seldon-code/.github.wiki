@@ -18,7 +18,7 @@ The first project revolves around creating Python bindings for the **Seldon** C+
 
 ## Hari-Plotter Enhancements and ASV Visuals
 
-The second project focuses on enhancing **Hari-Plotter**, our toolkit for dynamic simulation reruns and replotting. This involves developing functionalities for seamlessly running simulations, updating plots in real-time, and incorporating Animated Scientific Visualizations (ASV) to better represent the dynamics of opinions within social networks.
+The second project focuses on enhancing **Hari-Plotter**, our toolkit for dynamic simulation reruns and replotting. This involves developing functionalities for seamlessly running simulations, updating plots in real-time, and incorporating ASV for benchmarks to better represent the dynamics of opinions within social networks.
 
 **Required knowledge:** Strong command over Python, experience with scientific visualization libraries (e.g., Matplotlib, Plotly), and a keen interest in developing interactive visualization tools. Knowledge of simulation software and data processing would be advantageous.
 
